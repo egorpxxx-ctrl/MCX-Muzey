@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
+    <title>Музей Минсельхоза России — Экспонат</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f8f7f4;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #1e2a2e;
+            line-height: 1.5;
+            padding: 0;
+            margin: 0;
+        }
+
+        .card {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+        }
+
+        .photo-container {
+            width: 100%;
+            height: 50vh;
+            background-color: #e9e6df;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .content {
+            padding: 1.25rem;
+        }
+
+        .title {
+            font-size: 1.75rem;
+            font-weight: 600;
+            text-align: center;
+            color: #1f4f2b;
+            margin-bottom: 1.5rem;
+            line-height: 1.3;
+            word-break: break-word;
+            border-bottom: 2px solid #dce4cf;
+            padding-bottom: 0.75rem;
+        }
+
+        .info-block {
+            margin-bottom: 1.25rem;
+        }
+
+        /* Увеличенный размер текста для наименований подразделов */
+        .info-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            color: #7f8c6d;
+            margin-bottom: 0.25rem;
+        }
+
+        .info-value {
+            font-size: 1rem;
+            font-weight: 400;
+            color: #1e2a2e;
+            background-color: #faf9f5;
+            padding: 0.6rem 0.75rem;
+            border-radius: 12px;
+            word-break: break-word;
+            white-space: pre-wrap;
+        }
+
+        .qr-note {
+            margin-top: 2rem;
+            text-align: center;
+            font-size: 0.7rem;
+            color: #aaae9f;
+            border-top: 1px solid #e6e3da;
+            padding-top: 1rem;
+        }
+
+        @media (max-width: 480px) {
+            .content {
+                padding: 1rem;
+            }
+            .title {
+                font-size: 1.5rem;
+            }
+            .photo-container {
+                height: 50vh;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="photo-container">
+        <!-- Замените src на реальный путь к фото экспоната -->
+        <img src="C:\Users\e.pavlov\Desktop\Новая папка\photo_2026-05-12_16-12-27.jpg" alt="Фото экспоната">
+    </div>
+
+    <div class="content">
+        <div class="title">Хокейная клюшка</div>
+
+        <div class="info-block">
+            <div class="info-label">Страна / регион дарителя</div>
+            <div class="info-value">Ульяновская область</div>
+        </div>
+
+        <div class="info-block">
+            <div class="info-label">Кем подарен</div>
+            <div class="info-value">Команда "Волга"</div>
+        </div>
+
+        <!-- Раздел "Кому подарен" удалён -->
+
+        <div class="info-block">
+            <div class="info-label">Дата вручения</div>
+            <div class="info-value">17 апреля 2026 г.</div>
+        </div>
+
+        <div class="info-block">
+            <div class="info-label">Повод / событие</div>
+            <div class="info-value">Тренировочный сбор на базе казачьего хутора в период командировки Министра сельского хозяйства Российской Федерации О.Н. Лут</div>
+        </div>
+
+        <div class="info-block">
+            <div class="info-label">Описание предмета</div>
+            <div class="info-value">Дерево, ручная роспись.</div>
+        </div>
+
+        <div class="info-block">
+            <div class="info-label">Дополнительные сведения</div>
+            <div class="info-value">Клюшка от команды "Волга", играющей в Высшей лиге по хоккею с мячом</div>
+        </div>
+
+        <div class="qr-note">
+            QR-код на этикетке музея • Актуально на 2026 г.
+        </div>
+    </div>
+</div>
+</body>
+</html>
